@@ -1,7 +1,7 @@
 {
   "name": "Ichito",
   "username": "@Yihuiam",
-  "bio": "泛/友一切/学习中/酒精依赖/尼古丁依赖/咖啡因依赖\n喜欢致幻剂//增梦剂//音乐/影视/书籍 #drugtwt\n好闺闺@AraiNogawaovo \n梨梨@Hendry540558\n好闺闺@RottenCrow1",
+  "bio": "泛/友一切o大了会乱骂人请无视/学习中/酒精依赖/尼古丁依赖/咖啡因依赖/https://ngl.link/ichito2\n喜欢迷幻剂//增梦剂//音乐/影视/书籍 #drugtwt\n好闺闺@AraiNogawaovo \n梨梨@Hendry540558\n好闺闺@RottenCrow1",
   "location": "",
   "link": "https://t.me/+aIoNeZz4IZ8wYmJk",
   "avatar": "avatar/avatar.jpg",
@@ -10,26 +10,35 @@
   "bio_entities": {
     "hashtags": [
       {
-        "end": 56,
-        "start": 48,
+        "end": 90,
+        "start": 82,
         "tag": "drugtwt"
       }
     ],
     "mentions": [
       {
-        "end": 74,
-        "start": 60,
+        "end": 108,
+        "start": 94,
         "username": "AraiNogawaovo"
       },
       {
-        "end": 91,
-        "start": 78,
+        "end": 125,
+        "start": 112,
         "username": "Hendry540558"
       },
       {
-        "end": 107,
-        "start": 95,
+        "end": 141,
+        "start": 129,
         "username": "RottenCrow1"
+      }
+    ],
+    "urls": [
+      {
+        "display_url": "ngl.link/ichito2",
+        "end": 60,
+        "expanded_url": "https://ngl.link/ichito2",
+        "start": 37,
+        "url": "https://t.co/H1C8Tea4k9"
       }
     ]
   },

@@ -1,0 +1,360 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2116846521580666880"
+      ],
+      "media_source_tweet_id": [
+        "2116846927858024483"
+      ]
+    },
+    "author_id": "2041095876417122305",
+    "conversation_id": "2117482355992731961",
+    "created_at": "2026-11-03T05:01:49.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T06:01:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117482355992731961"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "52663254",
+          "start": 3,
+          "username": "Eternally_Jaded"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/JhLT3vzYEe",
+          "end": 76,
+          "expanded_url": "https://x.com/Eternally_Jaded/status/2116846927858024483/video/1",
+          "media_key": "13_2116846521580666880",
+          "start": 53,
+          "url": "https://t.co/JhLT3vzYEe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117482355992731961",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2116846521580666880"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2373
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116846927858024483",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Eternally_Jaded: A guy tries dmt from toad venon https://t.co/JhLT3vzYEe"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 135833,
+        "height": 720,
+        "media_key": "13_2116846521580666880",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116846521580666880/img/-x6NEtzBHcU7QA6N.jpg",
+        "public_metrics": {
+          "view_count": 16246501
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116846521580666880/vid/avc1/480x270/4da30HQXIk_Ks5Qn.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116846521580666880/vid/avc1/640x360/U1vz1Nudu7iCK8Do.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116846521580666880/vid/avc1/1280x720/VuisqA2lXZA6CuEk.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116846521580666880/pl/MUE1zh65Sjy_jVxb.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116846521580666880"
+          ],
+          "media_source_tweet_id": [
+            "2116846927858024483"
+          ]
+        },
+        "author_id": "2041095876417122305",
+        "conversation_id": "2117482355992731961",
+        "created_at": "2026-11-03T05:01:49.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T06:01:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117482355992731961"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "52663254",
+              "start": 3,
+              "username": "Eternally_Jaded"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JhLT3vzYEe",
+              "end": 76,
+              "expanded_url": "https://x.com/Eternally_Jaded/status/2116846927858024483/video/1",
+              "media_key": "13_2116846521580666880",
+              "start": 53,
+              "url": "https://t.co/JhLT3vzYEe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117482355992731961",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2116846521580666880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2373
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116846927858024483",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Eternally_Jaded: A guy tries dmt from toad venon https://t.co/JhLT3vzYEe"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116846521580666880"
+          ]
+        },
+        "author_id": "52663254",
+        "conversation_id": "2116846927858024483",
+        "created_at": "2026-11-01T10:56:51.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T11:56:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116846927858024483"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JhLT3vzYEe",
+              "end": 55,
+              "expanded_url": "https://x.com/Eternally_Jaded/status/2116846927858024483/video/1",
+              "media_key": "13_2116846521580666880",
+              "start": 32,
+              "url": "https://t.co/JhLT3vzYEe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116846927858024483",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2116846521580666880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 25294,
+          "impression_count": 30065712,
+          "like_count": 61747,
+          "quote_count": 2442,
+          "reply_count": 3166,
+          "retweet_count": 2373
+        },
+        "reply_settings": "everyone",
+        "text": "A guy tries dmt from toad venon https://t.co/JhLT3vzYEe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T10:09:51.000Z",
+        "description": "泛/友一切o大了会乱骂人请无视/学习中/酒精依赖/尼古丁依赖/咖啡因依赖/https://t.co/H1C8Tea4k9\n喜欢迷幻剂//增梦剂//音乐/影视/书籍 #drugtwt\n好闺闺@AraiNogawaovo \n梨梨@Hendry540558\n好闺闺@RottenCrow1",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 90,
+                "start": 82,
+                "tag": "drugtwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 108,
+                "start": 94,
+                "username": "AraiNogawaovo"
+              },
+              {
+                "end": 125,
+                "start": 112,
+                "username": "Hendry540558"
+              },
+              {
+                "end": 141,
+                "start": 129,
+                "username": "RottenCrow1"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/ichito2",
+                "end": 60,
+                "expanded_url": "https://ngl.link/ichito2",
+                "start": 37,
+                "url": "https://t.co/H1C8Tea4k9"
+              }
+            ]
+          }
+        },
+        "id": "2041095876417122305",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117482355992731961",
+        "name": "Ichito",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041095876417122305/1779626311",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041096137311182848/ZzV_BQ6K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 784,
+          "following_count": 1276,
+          "like_count": 11488,
+          "listed_count": 0,
+          "media_count": 72,
+          "tweet_count": 632
+        },
+        "url": "",
+        "username": "Yihuiam",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-07-01T07:33:09.000Z",
+        "description": "Tap the link below to Join my psychedelics shop https://t.co/cwgERChseS",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "signal.group/#CjQKIGbRmZsmr…",
+                "end": 71,
+                "expanded_url": "https://signal.group/#CjQKIGbRmZsmrMORIgcfOoXGnM6PAqWhgqShFEqatHD4jf80EhBBvusr6lRXHFJuIaIZyVLS",
+                "start": 48,
+                "url": "https://t.co/cwgERChseS"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "signal.me/#eu/KGhsIZBLUP…",
+                "end": 23,
+                "expanded_url": "https://signal.me/#eu/KGhsIZBLUPhn8UudSiElobqcckhbAeBAey4dSYcKxq9Gdc3Wl_ZLjLK6fBrNnLlu",
+                "start": 0,
+                "url": "https://t.co/1xjUr9dXci"
+              }
+            ]
+          }
+        },
+        "id": "52663254",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117355347795169740",
+        "name": "Justin Flynn",
+        "pinned_tweet_id": "2100978576283644077",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/52663254/1774980151",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039040572183531520/D-_H3iNZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11060,
+          "following_count": 7289,
+          "like_count": 53400,
+          "listed_count": 20,
+          "media_count": 1186,
+          "tweet_count": 4109
+        },
+        "url": "https://t.co/1xjUr9dXci",
+        "username": "Eternally_Jaded",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

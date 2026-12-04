@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041095876417122305",
+    "conversation_id": "2119346337510756553",
+    "created_at": "2026-11-08T11:44:47.000Z",
+    "display_text_range": [
+      9,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T12:44:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119395708059222242"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1824740901559951360",
+          "start": 0,
+          "username": "ventrgg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119395708059222242",
+    "in_reply_to_user_id": "1824740901559951360",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119346337510756553",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ventrgg 蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119346326072606720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWluQTmWQAA8ivZ.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041095876417122305",
+        "conversation_id": "2119346337510756553",
+        "created_at": "2026-11-08T11:44:47.000Z",
+        "display_text_range": [
+          9,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T12:44:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119395708059222242"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1824740901559951360",
+              "start": 0,
+              "username": "ventrgg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119395708059222242",
+        "in_reply_to_user_id": "1824740901559951360",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119346337510756553",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ventrgg 蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119346326072606720"
+          ]
+        },
+        "author_id": "1824740901559951360",
+        "conversation_id": "2119346337510756553",
+        "created_at": "2026-11-08T08:28:37.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T09:28:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119346337510756553"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3w87cVtzaS",
+              "end": 95,
+              "expanded_url": "https://x.com/ventrgg/status/2119346337510756553/photo/1",
+              "media_key": "3_2119346326072606720",
+              "start": 72,
+              "url": "https://t.co/3w87cVtzaS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119346337510756553",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119346326072606720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 987,
+          "like_count": 39,
+          "quote_count": 0,
+          "reply_count": 30,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "抽一个人一盒普瑞自选\n可自选75mg（30片）/150mg（10片）\n电赞评论我明晚7点抽数字\n本人不卖药单纯抽奖感谢推上这么好的流量，爱你们 https://t.co/3w87cVtzaS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T10:09:51.000Z",
+        "description": "泛/友一切o大了会乱骂人请无视/学习中/酒精依赖/尼古丁依赖/咖啡因依赖/https://t.co/H1C8Tea4k9\n喜欢迷幻剂//增梦剂//音乐/影视/书籍 #drugtwt\n好闺闺@AraiNogawaovo \n梨梨@Hendry540558\n好闺闺@RottenCrow1",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 90,
+                "start": 82,
+                "tag": "drugtwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 108,
+                "start": 94,
+                "username": "AraiNogawaovo"
+              },
+              {
+                "end": 125,
+                "start": 112,
+                "username": "Hendry540558"
+              },
+              {
+                "end": 141,
+                "start": 129,
+                "username": "RottenCrow1"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/ichito2",
+                "end": 60,
+                "expanded_url": "https://ngl.link/ichito2",
+                "start": 37,
+                "url": "https://t.co/H1C8Tea4k9"
+              }
+            ]
+          }
+        },
+        "id": "2041095876417122305",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119395708059222242",
+        "name": "Ichito",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041095876417122305/1779626311",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041096137311182848/ZzV_BQ6K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 803,
+          "following_count": 1313,
+          "like_count": 11769,
+          "listed_count": 0,
+          "media_count": 73,
+          "tweet_count": 656
+        },
+        "url": "",
+        "username": "Yihuiam",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-17T09:31:57.000Z",
+        "description": "🚪89.64，用于建设祖国\n徐王之女爱割手☺️日中混血\n直fo都会回，不跟主页全是网黄的人互关😡",
+        "id": "1824740901559951360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119390033337864244",
+        "name": "溶ける8964",
+        "pinned_tweet_id": "2119032930639196599",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1824740901559951360/1792846216",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119020245319077888/LNanz_nA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 193,
+          "following_count": 149,
+          "like_count": 13371,
+          "listed_count": 0,
+          "media_count": 166,
+          "tweet_count": 551
+        },
+        "url": "",
+        "username": "ventrgg",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

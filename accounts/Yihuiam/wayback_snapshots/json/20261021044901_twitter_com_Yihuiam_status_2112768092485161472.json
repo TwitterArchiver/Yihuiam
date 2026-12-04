@@ -1,0 +1,340 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041095876417122305",
+    "conversation_id": "2112495344194126052",
+    "created_at": "2026-10-21T04:49:01.000Z",
+    "display_text_range": [
+      24,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T05:49:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112768092485161472"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2063632258897252352",
+          "start": 0,
+          "username": "Lanan_2984"
+        },
+        {
+          "end": 23,
+          "id": "2021385985612001280",
+          "start": 12,
+          "username": "msksml2000"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112768092485161472",
+    "in_reply_to_user_id": "2063632258897252352",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112495344194126052",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Lanan_2984 @msksml2000 蹲"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041095876417122305",
+        "conversation_id": "2112495344194126052",
+        "created_at": "2026-10-21T04:49:01.000Z",
+        "display_text_range": [
+          24,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T05:49:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112768092485161472"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2063632258897252352",
+              "start": 0,
+              "username": "Lanan_2984"
+            },
+            {
+              "end": 23,
+              "id": "2021385985612001280",
+              "start": 12,
+              "username": "msksml2000"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112768092485161472",
+        "in_reply_to_user_id": "2063632258897252352",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112495344194126052",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Lanan_2984 @msksml2000 蹲"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2063632258897252352",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2112495344194126052",
+        "created_at": "2026-10-20T10:45:12.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T11:45:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112495344194126052"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112495344194126052",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2091,
+          "like_count": 86,
+          "quote_count": 0,
+          "reply_count": 78,
+          "retweet_count": 46
+        },
+        "reply_settings": "everyone",
+        "text": "500fo抽奖（提前抽了）\n一等奖：20cny  一人\n二等奖：8cny  二人\n三等奖：4cny  四人\n最近没钱力，不要嫌弃\n截止22号晚上11点，由Grok开奖"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T10:09:51.000Z",
+        "description": "泛/友一切o大了会乱骂人请无视/学习中/酒精依赖/尼古丁依赖/咖啡因依赖/https://t.co/H1C8Tea4k9\n喜欢迷幻剂//增梦剂//音乐/影视/书籍 #drugtwt\n好闺闺@AraiNogawaovo \n梨梨@Hendry540558\n好闺闺@RottenCrow1",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 90,
+                "start": 82,
+                "tag": "drugtwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 108,
+                "start": 94,
+                "username": "AraiNogawaovo"
+              },
+              {
+                "end": 125,
+                "start": 112,
+                "username": "Hendry540558"
+              },
+              {
+                "end": 141,
+                "start": 129,
+                "username": "RottenCrow1"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/ichito2",
+                "end": 60,
+                "expanded_url": "https://ngl.link/ichito2",
+                "start": 37,
+                "url": "https://t.co/H1C8Tea4k9"
+              }
+            ]
+          }
+        },
+        "id": "2041095876417122305",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112768092485161472",
+        "name": "Ichito",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041095876417122305/1779626311",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041096137311182848/ZzV_BQ6K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 744,
+          "following_count": 1217,
+          "like_count": 10965,
+          "listed_count": 0,
+          "media_count": 72,
+          "tweet_count": 597
+        },
+        "url": "",
+        "username": "Yihuiam",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-07T14:44:01.000Z",
+        "description": "双相/INFP/负面/性格不好/od/🔪/友同友全部/泛性恋/🚪30纯绿/同类互fo直接私信/喜欢所有善良的人^_^\n匿名箱↓",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lanan64541",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lanan64541",
+                "start": 0,
+                "url": "https://t.co/2wJQT6RK5G"
+              }
+            ]
+          }
+        },
+        "id": "2063632258897252352",
+        "is_identity_verified": false,
+        "location": "墓地",
+        "most_recent_tweet_id": "2112732605053624363",
+        "name": "蓝桉",
+        "pinned_tweet_id": "2112495344194126052",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2063632258897252352/1792501983",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106766469271007232/prV2ZKK7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 524,
+          "following_count": 370,
+          "like_count": 2135,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 757
+        },
+        "url": "https://t.co/2wJQT6RK5G",
+        "username": "Lanan_2984",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-11T00:49:25.000Z",
+        "description": "梦想是和所有人成为朋友！！！！\n“你可听到人们在唱愤怒的人群歌声嘹亮……”",
+        "id": "2021385985612001280",
+        "is_identity_verified": false,
+        "location": "0.1km",
+        "most_recent_tweet_id": "2112756899875860736",
+        "name": "偷面包的米格鲁",
+        "pinned_tweet_id": "2110194250214461937",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021385985612001280/1770771337",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103770733524758528/eDiPscKO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 238,
+          "following_count": 925,
+          "like_count": 8026,
+          "listed_count": 0,
+          "media_count": 432,
+          "tweet_count": 4689
+        },
+        "url": "",
+        "username": "msksml2000",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041095876417122305",
+    "conversation_id": "2125889531111223790",
+    "created_at": "2026-11-26T11:31:43.000Z",
+    "display_text_range": [
+      30,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T12:31:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125915398315139355"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2074936970610987008",
+          "start": 0,
+          "username": "NicoleTravabgk"
+        },
+        {
+          "end": 29,
+          "id": "1990083055231631361",
+          "start": 16,
+          "username": "misaki091224"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125915398315139355",
+    "in_reply_to_user_id": "2074936970610987008",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125889531111223790",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NicoleTravabgk @misaki091224 蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 899,
+        "media_key": "3_2125889510689124352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYCtPxxasAAuT-3.jpg",
+        "width": 1259
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041095876417122305",
+        "conversation_id": "2125889531111223790",
+        "created_at": "2026-11-26T11:31:43.000Z",
+        "display_text_range": [
+          30,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T12:31:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125915398315139355"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2074936970610987008",
+              "start": 0,
+              "username": "NicoleTravabgk"
+            },
+            {
+              "end": 29,
+              "id": "1990083055231631361",
+              "start": 16,
+              "username": "misaki091224"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125915398315139355",
+        "in_reply_to_user_id": "2074936970610987008",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125889531111223790",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NicoleTravabgk @misaki091224 蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125889510689124352"
+          ]
+        },
+        "author_id": "2074936970610987008",
+        "conversation_id": "2125889531111223790",
+        "created_at": "2026-11-26T09:48:55.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T10:48:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125889531111223790"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZJdcvDdqgX",
+              "end": 54,
+              "expanded_url": "https://x.com/NicoleTravabgk/status/2125889531111223790/photo/1",
+              "media_key": "3_2125889510689124352",
+              "start": 31,
+              "url": "https://t.co/ZJdcvDdqgX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125889531111223790",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125889510689124352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 197,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 13,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "600fo福利评论区转发抽一份小黄烟，祝大家开开心心，后天开 https://t.co/ZJdcvDdqgX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T10:09:51.000Z",
+        "description": "泛/友一切o大了会乱骂人请无视/学习中/酒精依赖/尼古丁依赖/咖啡因依赖/https://t.co/H1C8Tea4k9\n喜欢迷幻剂//增梦剂//音乐/影视/书籍 #drugtwt\n好闺闺@AraiNogawaovo \n梨梨@Hendry540558\n好闺闺@RottenCrow1",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 90,
+                "start": 82,
+                "tag": "drugtwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 108,
+                "start": 94,
+                "username": "AraiNogawaovo"
+              },
+              {
+                "end": 125,
+                "start": 112,
+                "username": "Hendry540558"
+              },
+              {
+                "end": 141,
+                "start": 129,
+                "username": "RottenCrow1"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/ichito2",
+                "end": 60,
+                "expanded_url": "https://ngl.link/ichito2",
+                "start": 37,
+                "url": "https://t.co/H1C8Tea4k9"
+              }
+            ]
+          }
+        },
+        "id": "2041095876417122305",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125915398315139355",
+        "name": "Ichito",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041095876417122305/1779626311",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041096137311182848/ZzV_BQ6K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 821,
+          "following_count": 1341,
+          "like_count": 12026,
+          "listed_count": 0,
+          "media_count": 76,
+          "tweet_count": 701
+        },
+        "url": "",
+        "username": "Yihuiam",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-08T19:23:10.000Z",
+        "description": "杀不死我的，只会让我更加强大\n平等交流社区/实验科研/药物科普/rc出售\n逃生仓：@QuantumStrr9uy\ntg群：https://t.co/6dIV2Getm3\n购买频道：https://t.co/iotvF7pLoK",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 41,
+                "username": "QuantumStrr9uy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/+gjb2OqUsan1jO…",
+                "end": 84,
+                "expanded_url": "https://t.me/+gjb2OqUsan1jOGNl",
+                "start": 61,
+                "url": "https://t.co/6dIV2Getm3"
+              },
+              {
+                "display_url": "t.me/pingjingluo",
+                "end": 113,
+                "expanded_url": "https://t.me/pingjingluo",
+                "start": 90,
+                "url": "https://t.co/iotvF7pLoK"
+              }
+            ]
+          }
+        },
+        "id": "2074936970610987008",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125889531111223790",
+        "name": "平静屋（rc有售）",
+        "pinned_tweet_id": "2119101339561304486",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101285311938797568/8lGOnqme_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 617,
+          "following_count": 43,
+          "like_count": 330,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 162
+        },
+        "url": "",
+        "username": "NicoleTravabgk",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-16T15:45:32.000Z",
+        "description": "胭芷慟",
+        "id": "1990083055231631361",
+        "is_identity_verified": false,
+        "location": "恨是唯一完整的残缺",
+        "most_recent_tweet_id": "2125894120141140351",
+        "name": "叫我不知道就好",
+        "pinned_tweet_id": "2122409692727271688",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1990083055231631361/1781402845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112752099037741057/esNC8YKU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 163,
+          "following_count": 70,
+          "like_count": 8841,
+          "listed_count": 1,
+          "media_count": 563,
+          "tweet_count": 5505
+        },
+        "url": "",
+        "username": "misaki091224",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

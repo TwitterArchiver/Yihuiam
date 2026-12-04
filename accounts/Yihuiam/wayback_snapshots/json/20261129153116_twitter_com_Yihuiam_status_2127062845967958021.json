@@ -1,0 +1,345 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041095876417122305",
+    "conversation_id": "2127062845967958021",
+    "created_at": "2026-11-29T15:31:16.000Z",
+    "display_text_range": [
+      0,
+      100
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T16:31:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127062845967958021"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1778696847563104256",
+          "start": 3,
+          "username": "gold_bihu"
+        }
+      ],
+      "urls": [
+        {
+          "description": "You can view and join @smoke_shiori right away.",
+          "display_url": "t.me/smoke_shiori",
+          "end": 100,
+          "expanded_url": "https://t.me/smoke_shiori",
+          "images": [
+            {
+              "height": 320,
+              "url": "https://pbs.twimg.com/news_img/2126972500563419136/I8JjwrLr?format=jpg&name=orig",
+              "width": 320
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2126972500563419136/I8JjwrLr?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 77,
+          "status": 200,
+          "title": "每日练肺",
+          "unwound_url": "https://t.me/smoke_shiori",
+          "url": "https://t.co/6dvFw2jhKL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127062845967958021",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 16
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126972453897564430",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gold_bihu: 点赞+转发\n抽两个宝宝做肺部spa\n1.小黑条*1（口味自选）\n2.玉米12t\n✈️群里有更多😋\n7日内找我兑不然作废重抽\nhttps://t.co/6dvFw2jhKL"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041095876417122305",
+        "conversation_id": "2127062845967958021",
+        "created_at": "2026-11-29T15:31:16.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T16:31:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127062845967958021"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1778696847563104256",
+              "start": 3,
+              "username": "gold_bihu"
+            }
+          ],
+          "urls": [
+            {
+              "description": "You can view and join @smoke_shiori right away.",
+              "display_url": "t.me/smoke_shiori",
+              "end": 100,
+              "expanded_url": "https://t.me/smoke_shiori",
+              "images": [
+                {
+                  "height": 320,
+                  "url": "https://pbs.twimg.com/news_img/2126972500563419136/I8JjwrLr?format=jpg&name=orig",
+                  "width": 320
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2126972500563419136/I8JjwrLr?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 77,
+              "status": 200,
+              "title": "每日练肺",
+              "unwound_url": "https://t.me/smoke_shiori",
+              "url": "https://t.co/6dvFw2jhKL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127062845967958021",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 16
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126972453897564430",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gold_bihu: 点赞+转发\n抽两个宝宝做肺部spa\n1.小黑条*1（口味自选）\n2.玉米12t\n✈️群里有更多😋\n7日内找我兑不然作废重抽\nhttps://t.co/6dvFw2jhKL"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1778696847563104256",
+        "conversation_id": "2126972453897564430",
+        "created_at": "2026-11-29T09:32:04.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T10:32:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126972453897564430"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "You can view and join @smoke_shiori right away.",
+              "display_url": "t.me/smoke_shiori",
+              "end": 85,
+              "expanded_url": "https://t.me/smoke_shiori",
+              "images": [
+                {
+                  "height": 320,
+                  "url": "https://pbs.twimg.com/news_img/2126972500563419136/I8JjwrLr?format=jpg&name=orig",
+                  "width": 320
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2126972500563419136/I8JjwrLr?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 62,
+              "status": 200,
+              "title": "每日练肺",
+              "unwound_url": "https://t.me/smoke_shiori",
+              "url": "https://t.co/6dvFw2jhKL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126972453897564430",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 990,
+          "like_count": 24,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "点赞+转发\n抽两个宝宝做肺部spa\n1.小黑条*1（口味自选）\n2.玉米12t\n✈️群里有更多😋\n7日内找我兑不然作废重抽\nhttps://t.co/6dvFw2jhKL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T10:09:51.000Z",
+        "description": "泛/友一切o大了会乱骂人请无视/学习中/酒精依赖/尼古丁依赖/咖啡因依赖/https://t.co/H1C8Tea4k9\n喜欢迷幻剂//增梦剂//音乐/影视/书籍 #drugtwt\n好闺闺@AraiNogawaovo \n梨梨@Hendry540558\n好闺闺@RottenCrow1",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 90,
+                "start": 82,
+                "tag": "drugtwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 108,
+                "start": 94,
+                "username": "AraiNogawaovo"
+              },
+              {
+                "end": 125,
+                "start": 112,
+                "username": "Hendry540558"
+              },
+              {
+                "end": 141,
+                "start": 129,
+                "username": "RottenCrow1"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/ichito2",
+                "end": 60,
+                "expanded_url": "https://ngl.link/ichito2",
+                "start": 37,
+                "url": "https://t.co/H1C8Tea4k9"
+              }
+            ]
+          }
+        },
+        "id": "2041095876417122305",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127062845967958021",
+        "name": "Ichito",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041095876417122305/1779626311",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041096137311182848/ZzV_BQ6K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 825,
+          "following_count": 1344,
+          "like_count": 12039,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 705
+        },
+        "url": "",
+        "username": "Yihuiam",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-12T08:09:17.000Z",
+        "description": "电子烟🈶｜od🐛｜同类互fo｜喜欢一切有意思的东西｜💊od:https://t.co/S8S0zEK1mv｜万幸在今天已经鱼龙混杂的互联网里，总有一个角落容许我们遇见:@dddlg28",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 92,
+                "start": 84,
+                "username": "dddlg28"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/ddddlg29",
+                "end": 53,
+                "expanded_url": "https://t.me/ddddlg29",
+                "start": 30,
+                "url": "https://t.co/S8S0zEK1mv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/zssl30",
+                "end": 23,
+                "expanded_url": "http://t.me/zssl30",
+                "start": 0,
+                "url": "https://t.co/KYuxfpJQLx"
+              }
+            ]
+          }
+        },
+        "id": "1778696847563104256",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126978063162585473",
+        "name": "多拉贡",
+        "pinned_tweet_id": "2117539129357746606",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1778696847563104256/1761665630",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009205027009859584/M8J2SLDY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1063,
+          "following_count": 621,
+          "like_count": 11371,
+          "listed_count": 1,
+          "media_count": 166,
+          "tweet_count": 2771
+        },
+        "url": "https://t.co/KYuxfpJQLx",
+        "username": "gold_bihu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

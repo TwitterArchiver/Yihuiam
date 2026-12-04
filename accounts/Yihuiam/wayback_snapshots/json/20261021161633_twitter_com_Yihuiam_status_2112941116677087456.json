@@ -1,0 +1,342 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041095876417122305",
+    "conversation_id": "2112941116677087456",
+    "created_at": "2026-10-21T16:16:33.000Z",
+    "display_text_range": [
+      0,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T17:16:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112941116677087456"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/raindropmuii/s…",
+          "end": 43,
+          "expanded_url": "https://twitter.com/raindropmuii/status/2112937192314286149",
+          "start": 20,
+          "url": "https://t.co/z985MMFZZc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112941116677087456",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112937192314286149",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我去第一次中奖就中了一等奖感谢老大😭😍 https://t.co/z985MMFZZc"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3996,
+        "media_key": "3_2112937173104177152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVKpKgOXsAASCP4.jpg",
+        "width": 1876
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041095876417122305",
+        "conversation_id": "2112941116677087456",
+        "created_at": "2026-10-21T16:16:33.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T17:16:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112941116677087456"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/raindropmuii/s…",
+              "end": 43,
+              "expanded_url": "https://twitter.com/raindropmuii/status/2112937192314286149",
+              "start": 20,
+              "url": "https://t.co/z985MMFZZc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112941116677087456",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112937192314286149",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我去第一次中奖就中了一等奖感谢老大😭😍 https://t.co/z985MMFZZc"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112937173104177152"
+          ]
+        },
+        "author_id": "2090508242518487040",
+        "conversation_id": "2112937192314286149",
+        "created_at": "2026-10-21T16:00:57.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T17:00:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112937192314286149"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 33,
+              "id": "2041095876417122305",
+              "start": 25,
+              "username": "Yihuiam"
+            },
+            {
+              "end": 44,
+              "id": "2096841020331978753",
+              "start": 35,
+              "username": "x1wtgywb"
+            },
+            {
+              "end": 55,
+              "id": "1945794729532379136",
+              "start": 46,
+              "username": "luoyumoe"
+            },
+            {
+              "end": 73,
+              "id": "1927075921506250753",
+              "start": 57,
+              "username": "hhhh16953276156"
+            },
+            {
+              "end": 88,
+              "id": "2047419861606051840",
+              "start": 75,
+              "username": "Kanaderu_kas"
+            },
+            {
+              "end": 112,
+              "id": "2085058089536163840",
+              "start": 98,
+              "username": "Dynamite_Pill"
+            },
+            {
+              "end": 124,
+              "id": "2101729579048329216",
+              "start": 113,
+              "username": "Kanatassss"
+            },
+            {
+              "end": 139,
+              "id": "1826281483675299840",
+              "start": 125,
+              "username": "ci_shang85157"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VeC7oUXq2M",
+              "end": 163,
+              "expanded_url": "https://x.com/Raindropmuii/status/2112937192314286149/photo/1",
+              "media_key": "3_2112937173104177152",
+              "start": 140,
+              "url": "https://t.co/VeC7oUXq2M"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112937192314286149",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112937173104177152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 70,
+          "like_count": 5,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "23.50抽取的 恭喜以下几位中奖 DM我领取 \n@Yihuiam \n@x1wtgywb \n@luoyumoe \n@hhhh16953276156\n @Kanaderu_kas \n还有3个参与奖\n@Dynamite_Pill\n@Kanatassss\n@ci_shang85157 https://t.co/VeC7oUXq2M"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T10:09:51.000Z",
+        "description": "泛/友一切o大了会乱骂人请无视/学习中/酒精依赖/尼古丁依赖/咖啡因依赖/https://t.co/H1C8Tea4k9\n喜欢迷幻剂//增梦剂//音乐/影视/书籍 #drugtwt\n好闺闺@AraiNogawaovo \n梨梨@Hendry540558\n好闺闺@RottenCrow1",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 90,
+                "start": 82,
+                "tag": "drugtwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 108,
+                "start": 94,
+                "username": "AraiNogawaovo"
+              },
+              {
+                "end": 125,
+                "start": 112,
+                "username": "Hendry540558"
+              },
+              {
+                "end": 141,
+                "start": 129,
+                "username": "RottenCrow1"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/ichito2",
+                "end": 60,
+                "expanded_url": "https://ngl.link/ichito2",
+                "start": 37,
+                "url": "https://t.co/H1C8Tea4k9"
+              }
+            ]
+          }
+        },
+        "id": "2041095876417122305",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112941116677087456",
+        "name": "Ichito",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041095876417122305/1779626311",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041096137311182848/ZzV_BQ6K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 746,
+          "following_count": 1219,
+          "like_count": 10991,
+          "listed_count": 0,
+          "media_count": 72,
+          "tweet_count": 599
+        },
+        "url": "",
+        "username": "Yihuiam",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-20T18:40:04.000Z",
+        "description": "=Ritsuka/三三\n你骂我那就是你对  友所有人 \n我的天呐 不挽春大人@S4UFML",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 45,
+                "start": 38,
+                "username": "S4UFML"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raindropmuii",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raindropmuii",
+                "start": 0,
+                "url": "https://t.co/QjTwJgM8Ho"
+              }
+            ]
+          }
+        },
+        "id": "2090508242518487040",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112937192314286149",
+        "name": "Ritsuka",
+        "pinned_tweet_id": "2111613257035460674",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090508242518487040/1791773858",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108458595805466624/hhk-MYSV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 258,
+          "following_count": 226,
+          "like_count": 2038,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 1064
+        },
+        "url": "https://t.co/QjTwJgM8Ho",
+        "username": "Raindropmuii",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

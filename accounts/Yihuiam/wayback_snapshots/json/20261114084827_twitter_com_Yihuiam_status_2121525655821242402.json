@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041095876417122305",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "News",
+          "id": "1046545033657081857",
+          "name": "News"
+        }
+      }
+    ],
+    "conversation_id": "2121525655821242402",
+    "created_at": "2026-11-14T08:48:27.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T09:48:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121525655821242402"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1993304535121739776",
+          "start": 3,
+          "username": "pharman_lab"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121525655821242402",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 52
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121078228668526900",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @pharman_lab: ついに来るぞ、LSDが医薬品となる時代🌈\n\nドラッグカルチャー界隈がざわつきそうなニュースです。\n\nあのみんな大好きLSDが、全般性不安障害（GAD）の治療薬としてFDA承認を目指す段階に入ってきました。\n\nDefinium Therapeut…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041095876417122305",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "News",
+              "id": "1046545033657081857",
+              "name": "News"
+            }
+          }
+        ],
+        "conversation_id": "2121525655821242402",
+        "created_at": "2026-11-14T08:48:27.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T09:48:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121525655821242402"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1993304535121739776",
+              "start": 3,
+              "username": "pharman_lab"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121525655821242402",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 52
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121078228668526900",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @pharman_lab: ついに来るぞ、LSDが医薬品となる時代🌈\n\nドラッグカルチャー界隈がざわつきそうなニュースです。\n\nあのみんな大好きLSDが、全般性不安障害（GAD）の治療薬としてFDA承認を目指す段階に入ってきました。\n\nDefinium Therapeut…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1993304535121739776",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "News",
+              "id": "1046545033657081857",
+              "name": "News"
+            }
+          }
+        ],
+        "conversation_id": "2121078228668526900",
+        "created_at": "2026-11-13T03:10:32.000Z",
+        "display_text_range": [
+          0,
+          148
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T04:10:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121078228668526900"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121078228668526900",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {},
+          "text": "ついに来るぞ、LSDが医薬品となる時代🌈\n\nドラッグカルチャー界隈がざわつきそうなニュースです。\n\nあのみんな大好きLSDが、全般性不安障害（GAD）の治療薬としてFDA承認を目指す段階に入ってきました。\n\nDefinium Therapeuticsが開発するLSD酒石酸塩「DT120 ODT」\n\nなんと、GADを対象とした2つの第3相試験で、両方とも主要評価項目を達成。\n\n効果量は0.81と0.64。\n\nこれはなかなか優秀かつ強烈な数字。\n\nかつてカウンターカルチャーやサイケデリック・ムーブメントの象徴だったLSDが、今度は製薬会社によって規格化され、臨床試験を突破し、医薬品として承認を狙っているんです。\n\nヒッピーたちが夢見たサイケデリックの時代が、まさか製薬企業の治験データとFDAの審査を経由して戻ってくるとは…\n\nLSDそのものが、ついに社会復帰どころか医療界デビューしちゃうかも🤭\n\n次はうつ病を対象とした第3相試験の結果が2027年に控えているそうです。\n\n歴史が動いている。\n世界的ですもんね。乗るしかない、このビッグウェーブに。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 80,
+          "impression_count": 23240,
+          "like_count": 369,
+          "quote_count": 16,
+          "reply_count": 5,
+          "retweet_count": 52
+        },
+        "reply_settings": "everyone",
+        "text": "ついに来るぞ、LSDが医薬品となる時代🌈\n\nドラッグカルチャー界隈がざわつきそうなニュースです。\n\nあのみんな大好きLSDが、全般性不安障害（GAD）の治療薬としてFDA承認を目指す段階に入ってきました。\n\nDefinium Therapeuticsが開発するLSD酒石酸塩「DT120 ODT」"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T10:09:51.000Z",
+        "description": "泛/友一切o大了会乱骂人请无视/学习中/酒精依赖/尼古丁依赖/咖啡因依赖/https://t.co/H1C8Tea4k9\n喜欢迷幻剂//增梦剂//音乐/影视/书籍 #drugtwt\n好闺闺@AraiNogawaovo \n梨梨@Hendry540558\n好闺闺@RottenCrow1",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 90,
+                "start": 82,
+                "tag": "drugtwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 108,
+                "start": 94,
+                "username": "AraiNogawaovo"
+              },
+              {
+                "end": 125,
+                "start": 112,
+                "username": "Hendry540558"
+              },
+              {
+                "end": 141,
+                "start": 129,
+                "username": "RottenCrow1"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/ichito2",
+                "end": 60,
+                "expanded_url": "https://ngl.link/ichito2",
+                "start": 37,
+                "url": "https://t.co/H1C8Tea4k9"
+              }
+            ]
+          }
+        },
+        "id": "2041095876417122305",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121525655821242402",
+        "name": "Ichito",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041095876417122305/1779626311",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041096137311182848/ZzV_BQ6K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 813,
+          "following_count": 1327,
+          "like_count": 11858,
+          "listed_count": 0,
+          "media_count": 74,
+          "tweet_count": 675
+        },
+        "url": "",
+        "username": "Yihuiam",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-25T13:04:48.000Z",
+        "description": "ハームリダクション・ヘルスケア・美容・バイオハック 等… 勝手に解説したいひと。一部で議論を呼ぶような題材を扱っております🧑‍🔬 医療業界のポジショントークなし🥼 専門は作用解析⚗️🔬💊 雇われ社長⚖️\n\n真実は文字の中にはない.紙そのものに深く,染み込ませてある🌈🚲️🍌🐒💨",
+        "id": "1993304535121739776",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2121520137983643843",
+        "name": "バイオハック 猿 🧪",
+        "pinned_tweet_id": "2117194208239026433",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1993304535121739776/1792048327",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074211447090155520/7QyDbzBL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1315,
+          "following_count": 1263,
+          "like_count": 28445,
+          "listed_count": 11,
+          "media_count": 1086,
+          "tweet_count": 9152
+        },
+        "url": "",
+        "username": "pharman_lab",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

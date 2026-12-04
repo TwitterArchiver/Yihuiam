@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041095876417122305",
+    "conversation_id": "2114389319586808168",
+    "created_at": "2026-10-25T16:11:11.000Z",
+    "display_text_range": [
+      0,
+      121
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T17:11:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114389319586808168"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1900552328937435136",
+          "start": 3,
+          "username": "fengyanuuu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114389319586808168",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 61
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114192328659214379",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @fengyanuuu: 500fo抽奖！\n一等奖 宜家大鲨鲨*1 （折现129）\n二等奖 宜家小鲨鲨*3（折现49）\n三等奖 9.9r *5\n不知道有多少人喵 如果人很多的话再加一点🥰\n点赞回复就可以参与了喵\n3天后（10.28）开奖"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041095876417122305",
+        "conversation_id": "2114389319586808168",
+        "created_at": "2026-10-25T16:11:11.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T17:11:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114389319586808168"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1900552328937435136",
+              "start": 3,
+              "username": "fengyanuuu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114389319586808168",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 61
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114192328659214379",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @fengyanuuu: 500fo抽奖！\n一等奖 宜家大鲨鲨*1 （折现129）\n二等奖 宜家小鲨鲨*3（折现49）\n三等奖 9.9r *5\n不知道有多少人喵 如果人很多的话再加一点🥰\n点赞回复就可以参与了喵\n3天后（10.28）开奖"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1900552328937435136",
+        "conversation_id": "2114192328659214379",
+        "created_at": "2026-10-25T03:08:25.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T03:51:31.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114188074787737798",
+          "2114192328659214379"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114192328659214379",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 23799,
+          "like_count": 634,
+          "quote_count": 0,
+          "reply_count": 471,
+          "retweet_count": 61
+        },
+        "reply_settings": "everyone",
+        "text": "500fo抽奖！\n一等奖 宜家大鲨鲨*1 （折现129）\n二等奖 宜家小鲨鲨*3（折现49）\n三等奖 9.9r *5\n不知道有多少人喵 如果人很多的话再加一点🥰\n点赞回复就可以参与了喵\n3天后（10.28）开奖"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T10:09:51.000Z",
+        "description": "泛/友一切o大了会乱骂人请无视/学习中/酒精依赖/尼古丁依赖/咖啡因依赖/https://t.co/H1C8Tea4k9\n喜欢迷幻剂//增梦剂//音乐/影视/书籍 #drugtwt\n好闺闺@AraiNogawaovo \n梨梨@Hendry540558\n好闺闺@RottenCrow1",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 90,
+                "start": 82,
+                "tag": "drugtwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 108,
+                "start": 94,
+                "username": "AraiNogawaovo"
+              },
+              {
+                "end": 125,
+                "start": 112,
+                "username": "Hendry540558"
+              },
+              {
+                "end": 141,
+                "start": 129,
+                "username": "RottenCrow1"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/ichito2",
+                "end": 60,
+                "expanded_url": "https://ngl.link/ichito2",
+                "start": 37,
+                "url": "https://t.co/H1C8Tea4k9"
+              }
+            ]
+          }
+        },
+        "id": "2041095876417122305",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114389319586808168",
+        "name": "Ichito",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041095876417122305/1779626311",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041096137311182848/ZzV_BQ6K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 751,
+          "following_count": 1218,
+          "like_count": 11093,
+          "listed_count": 0,
+          "media_count": 72,
+          "tweet_count": 611
+        },
+        "url": "",
+        "username": "Yihuiam",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-14T14:19:25.000Z",
+        "description": "mtf🏳️‍⚧️ 无证含糖🍥丨INTP丨坐标苏州/🇬🇧布里斯托\n很想面基 但是线下社交能力几乎为0喵 QAQ\n大量负面内容+少量日常：@badshark111\n宝宝：@mikufanSHY",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 67,
+                "username": "badshark111"
+              },
+              {
+                "end": 94,
+                "start": 83,
+                "username": "mikufanSHY"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/fengyanuuu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/fengyanuuu",
+                "start": 0,
+                "url": "https://t.co/OpcjPj9mPY"
+              }
+            ]
+          }
+        },
+        "id": "1900552328937435136",
+        "is_identity_verified": false,
+        "location": "Bristol, England",
+        "most_recent_tweet_id": "2114314406028788096",
+        "name": "鲨鲨喵🍥",
+        "pinned_tweet_id": "2079348965515141155",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1900552328937435136/1778346618",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098216311931408385/bldbGzSp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 754,
+          "following_count": 521,
+          "like_count": 8954,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 331
+        },
+        "url": "https://t.co/OpcjPj9mPY",
+        "username": "fengyanuuu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

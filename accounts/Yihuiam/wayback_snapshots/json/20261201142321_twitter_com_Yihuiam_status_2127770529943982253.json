@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041095876417122305",
+    "conversation_id": "2127313966926045386",
+    "created_at": "2026-12-01T14:23:21.000Z",
+    "display_text_range": [
+      17,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T15:23:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127770529943982253"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2101946786088960000",
+          "start": 0,
+          "username": "kaaaaaaaaaaa_10"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127770529943982253",
+    "in_reply_to_user_id": "2101946786088960000",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127769887741452449",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kaaaaaaaaaaa_10 正好跟monster作用抵消了🤤"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 443,
+        "media_key": "3_2127769881299034112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYdbbwKaoAAqIvT.png",
+        "width": 242
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041095876417122305",
+        "conversation_id": "2127313966926045386",
+        "created_at": "2026-12-01T14:23:21.000Z",
+        "display_text_range": [
+          17,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T15:23:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127770529943982253"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2101946786088960000",
+              "start": 0,
+              "username": "kaaaaaaaaaaa_10"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127770529943982253",
+        "in_reply_to_user_id": "2101946786088960000",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127769887741452449",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kaaaaaaaaaaa_10 正好跟monster作用抵消了🤤"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127769881299034112"
+          ]
+        },
+        "author_id": "2101946786088960000",
+        "conversation_id": "2127313966926045386",
+        "created_at": "2026-12-01T14:20:47.000Z",
+        "display_text_range": [
+          9,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T15:20:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127769887741452449"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2041095876417122305",
+              "start": 0,
+              "username": "Yihuiam"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/SgYM6WLwEQ",
+              "end": 55,
+              "expanded_url": "https://x.com/kaaaaaaaaaaa_10/status/2127769887741452449/photo/1",
+              "media_key": "3_2127769881299034112",
+              "start": 32,
+              "url": "https://t.co/SgYM6WLwEQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127769887741452449",
+        "in_reply_to_user_id": "2041095876417122305",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127769881299034112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127313966926045386",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yihuiam ガチで接種したらキマるモンスターのマークやん https://t.co/SgYM6WLwEQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T10:09:51.000Z",
+        "description": "泛/友一切o大了会乱骂人请无视/学习中/酒精依赖/尼古丁依赖/咖啡因依赖/https://t.co/H1C8Tea4k9\n喜欢迷幻剂//增梦剂//音乐/影视/书籍 #drugtwt\n好闺闺@AraiNogawaovo \n梨梨@Hendry540558\n好闺闺@RottenCrow1",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 90,
+                "start": 82,
+                "tag": "drugtwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 108,
+                "start": 94,
+                "username": "AraiNogawaovo"
+              },
+              {
+                "end": 125,
+                "start": 112,
+                "username": "Hendry540558"
+              },
+              {
+                "end": 141,
+                "start": 129,
+                "username": "RottenCrow1"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/ichito2",
+                "end": 60,
+                "expanded_url": "https://ngl.link/ichito2",
+                "start": 37,
+                "url": "https://t.co/H1C8Tea4k9"
+              }
+            ]
+          }
+        },
+        "id": "2041095876417122305",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127770529943982253",
+        "name": "Ichito",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041095876417122305/1779626311",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041096137311182848/ZzV_BQ6K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 847,
+          "following_count": 1353,
+          "like_count": 12098,
+          "listed_count": 0,
+          "media_count": 78,
+          "tweet_count": 717
+        },
+        "url": "",
+        "username": "Yihuiam",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-21T08:12:52.000Z",
+        "description": "マイハニーやねん\n\nhttps://t.co/uwvibpZFmt",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "x.com/nekomao0107?s=…",
+                "end": 33,
+                "expanded_url": "https://x.com/nekomao0107?s=21",
+                "start": 10,
+                "url": "https://t.co/uwvibpZFmt"
+              }
+            ]
+          }
+        },
+        "id": "2101946786088960000",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127770490320330993",
+        "name": "非社交カーテン",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101948827276296192/z6fGiMZG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20,
+          "following_count": 30,
+          "like_count": 740,
+          "listed_count": 0,
+          "media_count": 66,
+          "tweet_count": 461
+        },
+        "url": "",
+        "username": "kaaaaaaaaaaa_10",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

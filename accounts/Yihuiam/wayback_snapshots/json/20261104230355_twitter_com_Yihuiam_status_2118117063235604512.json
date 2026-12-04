@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041095876417122305",
+    "conversation_id": "2118117063235604512",
+    "created_at": "2026-11-04T23:03:55.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T00:03:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118117063235604512"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 4,
+          "start": 0,
+          "tag": "小鹿神"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/liu_lu43456/st…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/liu_lu43456/status/2117896397622247467",
+          "start": 5,
+          "url": "https://t.co/fPThGJ9mIz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118117063235604512",
+    "lang": "qht",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117896397622247467",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "#小鹿神 https://t.co/fPThGJ9mIz"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041095876417122305",
+        "conversation_id": "2118117063235604512",
+        "created_at": "2026-11-04T23:03:55.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T00:03:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118117063235604512"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 4,
+              "start": 0,
+              "tag": "小鹿神"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/liu_lu43456/st…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/liu_lu43456/status/2117896397622247467",
+              "start": 5,
+              "url": "https://t.co/fPThGJ9mIz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118117063235604512",
+        "lang": "qht",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117896397622247467",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "#小鹿神 https://t.co/fPThGJ9mIz"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1912916776519954432",
+        "conversation_id": "2117896397622247467",
+        "created_at": "2026-11-04T08:27:04.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T09:27:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117896397622247467"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 20,
+              "start": 16,
+              "tag": "小鹿神"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117896397622247467",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3155,
+          "like_count": 40,
+          "quote_count": 24,
+          "reply_count": 24,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "今日红包，抽奖形式，转发带标签 #小鹿神 即可参与，晚上截止，中奖者我会私聊，等我600fo了再给你们包大红包\n\n一等奖:40CNY\n二等奖20CNY\n三等奖:6.6CNY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T10:09:51.000Z",
+        "description": "泛/友一切o大了会乱骂人请无视/学习中/酒精依赖/尼古丁依赖/咖啡因依赖/https://t.co/H1C8Tea4k9\n喜欢迷幻剂//增梦剂//音乐/影视/书籍 #drugtwt\n好闺闺@AraiNogawaovo \n梨梨@Hendry540558\n好闺闺@RottenCrow1",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 90,
+                "start": 82,
+                "tag": "drugtwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 108,
+                "start": 94,
+                "username": "AraiNogawaovo"
+              },
+              {
+                "end": 125,
+                "start": 112,
+                "username": "Hendry540558"
+              },
+              {
+                "end": 141,
+                "start": 129,
+                "username": "RottenCrow1"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/ichito2",
+                "end": 60,
+                "expanded_url": "https://ngl.link/ichito2",
+                "start": 37,
+                "url": "https://t.co/H1C8Tea4k9"
+              }
+            ]
+          }
+        },
+        "id": "2041095876417122305",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118117063235604512",
+        "name": "Ichito",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041095876417122305/1779626311",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041096137311182848/ZzV_BQ6K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 785,
+          "following_count": 1276,
+          "like_count": 11532,
+          "listed_count": 0,
+          "media_count": 72,
+          "tweet_count": 641
+        },
+        "url": "",
+        "username": "Yihuiam",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-17T17:11:35.000Z",
+        "description": "🟪MBTI:INTP-T🟣/5w4🧬/处女座♍/MtX🏳️‍⚧️/给点钱钱给我钱/平等歧视所有人/禁止政治讨论吵架/✟昇天✟平易近人/当我好友吧💗/聊天消失/难主动/行星小鹿，游荡宇宙/",
+        "id": "1912916776519954432",
+        "is_identity_verified": false,
+        "location": "石家庄市",
+        "most_recent_tweet_id": "2117996643241066536",
+        "name": "Gyouboshi小鹿＃毕宿五",
+        "pinned_tweet_id": "2089748590751359342",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1912916776519954432/1753627866",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065994757302566912/A2aCzvVM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 586,
+          "following_count": 145,
+          "like_count": 422,
+          "listed_count": 3,
+          "media_count": 444,
+          "tweet_count": 3043
+        },
+        "url": "",
+        "username": "liu_lu43456",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

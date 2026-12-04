@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041095876417122305",
+    "conversation_id": "2117278463988314169",
+    "created_at": "2026-11-02T15:31:37.000Z",
+    "display_text_range": [
+      0,
+      125
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T16:31:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117278463988314169"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2089649079705866240",
+          "start": 3,
+          "username": "souomaono"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117278463988314169",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 109
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115639473530978451",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @souomaono: 💕引流抽奖💕\n因为要卖药药但是流量太低了故开个抽奖喵\n🤍一等奖：橙普一盒🤍\n🤍二等奖：麦当劳小食三件随心配（折算20喵\n🤍三等奖：5.2×3\n参与方式：关注 评论 转帖\n（找我买药药可以领无偿占卜哦 专业算卦od妹（（（"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041095876417122305",
+        "conversation_id": "2117278463988314169",
+        "created_at": "2026-11-02T15:31:37.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T16:31:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117278463988314169"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2089649079705866240",
+              "start": 3,
+              "username": "souomaono"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117278463988314169",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 109
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115639473530978451",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @souomaono: 💕引流抽奖💕\n因为要卖药药但是流量太低了故开个抽奖喵\n🤍一等奖：橙普一盒🤍\n🤍二等奖：麦当劳小食三件随心配（折算20喵\n🤍三等奖：5.2×3\n参与方式：关注 评论 转帖\n（找我买药药可以领无偿占卜哦 专业算卦od妹（（（"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2089649079705866240",
+        "conversation_id": "2115639473530978451",
+        "created_at": "2026-10-29T02:58:51.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T03:58:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115639473530978451"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115639473530978451",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 3568,
+          "like_count": 115,
+          "quote_count": 1,
+          "reply_count": 104,
+          "retweet_count": 109
+        },
+        "reply_settings": "everyone",
+        "text": "💕引流抽奖💕\n因为要卖药药但是流量太低了故开个抽奖喵\n🤍一等奖：橙普一盒🤍\n🤍二等奖：麦当劳小食三件随心配（折算20喵\n🤍三等奖：5.2×3\n参与方式：关注 评论 转帖\n（找我买药药可以领无偿占卜哦 专业算卦od妹（（（"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T10:09:51.000Z",
+        "description": "泛/友一切o大了会乱骂人请无视/学习中/酒精依赖/尼古丁依赖/咖啡因依赖/https://t.co/H1C8Tea4k9\n喜欢迷幻剂//增梦剂//音乐/影视/书籍 #drugtwt\n好闺闺@AraiNogawaovo \n梨梨@Hendry540558\n好闺闺@RottenCrow1",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 90,
+                "start": 82,
+                "tag": "drugtwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 108,
+                "start": 94,
+                "username": "AraiNogawaovo"
+              },
+              {
+                "end": 125,
+                "start": 112,
+                "username": "Hendry540558"
+              },
+              {
+                "end": 141,
+                "start": 129,
+                "username": "RottenCrow1"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/ichito2",
+                "end": 60,
+                "expanded_url": "https://ngl.link/ichito2",
+                "start": 37,
+                "url": "https://t.co/H1C8Tea4k9"
+              }
+            ]
+          }
+        },
+        "id": "2041095876417122305",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117278463988314169",
+        "name": "Ichito",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041095876417122305/1779626311",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041096137311182848/ZzV_BQ6K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 782,
+          "following_count": 1275,
+          "like_count": 11440,
+          "listed_count": 0,
+          "media_count": 72,
+          "tweet_count": 624
+        },
+        "url": "",
+        "username": "Yihuiam",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-18T09:44:12.000Z",
+        "description": "低价出售pr dxm 港美 bron\n男的过门槛陪聊 我都会回\n拒绝药物滥用 拥抱美好明天",
+        "id": "2089649079705866240",
+        "is_identity_verified": false,
+        "location": "🚪52",
+        "most_recent_tweet_id": "2117161190074003777",
+        "name": "小奏神（普瑞白兔等在售中）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089649079705866240/1793123763",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115147030138081280/UBp8mLoN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 247,
+          "following_count": 36,
+          "like_count": 48,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 104
+        },
+        "url": "",
+        "username": "souomaono",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

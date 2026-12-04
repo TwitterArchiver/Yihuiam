@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041095876417122305",
+    "conversation_id": "2123033978819199431",
+    "created_at": "2026-11-18T13:55:41.000Z",
+    "display_text_range": [
+      18,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T14:55:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123052526270546044"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2114943266651348992",
+          "start": 0,
+          "username": "Kumon5ts2"
+        },
+        {
+          "end": 17,
+          "id": "2067799247349792768",
+          "start": 11,
+          "username": "q1lwm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123052526270546044",
+    "in_reply_to_user_id": "2114943266651348992",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123033978819199431",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Kumon5ts2 @q1lwm 蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123033950868115456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXaIIUeWkAA4nmO.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041095876417122305",
+        "conversation_id": "2123033978819199431",
+        "created_at": "2026-11-18T13:55:41.000Z",
+        "display_text_range": [
+          18,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T14:55:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123052526270546044"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2114943266651348992",
+              "start": 0,
+              "username": "Kumon5ts2"
+            },
+            {
+              "end": 17,
+              "id": "2067799247349792768",
+              "start": 11,
+              "username": "q1lwm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123052526270546044",
+        "in_reply_to_user_id": "2114943266651348992",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123033978819199431",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kumon5ts2 @q1lwm 蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123033950868115456"
+          ]
+        },
+        "author_id": "2114943266651348992",
+        "conversation_id": "2123033978819199431",
+        "created_at": "2026-11-18T12:41:59.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T13:41:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123033978819199431"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kYfNradDr8",
+              "end": 49,
+              "expanded_url": "https://x.com/Kumon5ts2/status/2123033978819199431/photo/1",
+              "media_key": "3_2123033950868115456",
+              "start": 26,
+              "url": "https://t.co/kYfNradDr8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123033978819199431",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123033950868115456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 182,
+          "like_count": 9,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "轉➕關➕評這條\n抽3個人發15.52\n11.25開 https://t.co/kYfNradDr8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T10:09:51.000Z",
+        "description": "泛/友一切o大了会乱骂人请无视/学习中/酒精依赖/尼古丁依赖/咖啡因依赖/https://t.co/H1C8Tea4k9\n喜欢迷幻剂//增梦剂//音乐/影视/书籍 #drugtwt\n好闺闺@AraiNogawaovo \n梨梨@Hendry540558\n好闺闺@RottenCrow1",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 90,
+                "start": 82,
+                "tag": "drugtwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 108,
+                "start": 94,
+                "username": "AraiNogawaovo"
+              },
+              {
+                "end": 125,
+                "start": 112,
+                "username": "Hendry540558"
+              },
+              {
+                "end": 141,
+                "start": 129,
+                "username": "RottenCrow1"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/ichito2",
+                "end": 60,
+                "expanded_url": "https://ngl.link/ichito2",
+                "start": 37,
+                "url": "https://t.co/H1C8Tea4k9"
+              }
+            ]
+          }
+        },
+        "id": "2041095876417122305",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123052526270546044",
+        "name": "Ichito",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041095876417122305/1779626311",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041096137311182848/ZzV_BQ6K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 815,
+          "following_count": 1330,
+          "like_count": 11914,
+          "listed_count": 0,
+          "media_count": 74,
+          "tweet_count": 686
+        },
+        "url": "",
+        "username": "Yihuiam",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-27T04:54:23.000Z",
+        "description": "我⋯⋯",
+        "id": "2114943266651348992",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123033978819199431",
+        "name": "吃掉",
+        "pinned_tweet_id": "2123030563846254752",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114943266651348992/1793563968",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116986758726574080/cJEFq3vO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 49,
+          "following_count": 42,
+          "like_count": 103,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 44
+        },
+        "url": "",
+        "username": "Kumon5ts2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-19T02:39:48.000Z",
+        "description": "肥朝第一唐🍬人｜消肿🕰️博主｜love❤️（哈基米🐱 耍起  😋 ） ｜查成分互fo（正常的都会回fo）｜不🚫（🚬 🍺 欧弟 🔪🩸 见证 💊 ）｜不约 不谈 不下海 不聊骚\n偶尔发一些认同的观点/有趣的日常/软se qing内容，对我发的帖子感到厌恶/反感的请屏蔽/拉黑我\n分身：@ftgwc",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 146,
+                "start": 140,
+                "username": "ftgwc"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/chucaoji",
+                "end": 23,
+                "expanded_url": "https://ngl.link/chucaoji",
+                "start": 0,
+                "url": "https://t.co/G5Df3Tr4t3"
+              }
+            ]
+          }
+        },
+        "id": "2067799247349792768",
+        "is_identity_verified": false,
+        "location": "11.4km",
+        "most_recent_tweet_id": "2123050161354195040",
+        "name": "quan",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2067799247349792768/1792769844",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113656036767027200/k_pTGOHw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 589,
+          "following_count": 1480,
+          "like_count": 1355,
+          "listed_count": 2,
+          "media_count": 149,
+          "tweet_count": 1742
+        },
+        "url": "https://t.co/G5Df3Tr4t3",
+        "username": "q1lwm",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

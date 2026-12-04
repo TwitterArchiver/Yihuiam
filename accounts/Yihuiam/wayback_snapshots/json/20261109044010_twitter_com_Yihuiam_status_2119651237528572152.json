@@ -1,0 +1,322 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041095876417122305",
+    "conversation_id": "2119651237528572152",
+    "created_at": "2026-11-09T04:40:10.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T05:40:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119651237528572152"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1978428582100938752",
+          "start": 3,
+          "username": "q1anzhuo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119651237528572152",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 27
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119372377314435176",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @q1anzhuo: 我终于想起来开抽奖了\n你好我是小浅！愿望是与你相连接/09美术生休学一年有余，偶尔发点丑画/友一切/💊/已戒割/文史哲学习中（半吊子都算不上ww，近期在看情境主义相关\n互fo 评论留药效里最喜欢的专辑抽两个18.8，11.10开奖，微查成分互fo\n求…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119372364995772417",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWmF7-JaQAE41YE.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119372364995788800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWmF7-JagAABOrs.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119372364999954432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWmF7-KaEAAdMSw.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041095876417122305",
+        "conversation_id": "2119651237528572152",
+        "created_at": "2026-11-09T04:40:10.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T05:40:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119651237528572152"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1978428582100938752",
+              "start": 3,
+              "username": "q1anzhuo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119651237528572152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 27
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119372377314435176",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @q1anzhuo: 我终于想起来开抽奖了\n你好我是小浅！愿望是与你相连接/09美术生休学一年有余，偶尔发点丑画/友一切/💊/已戒割/文史哲学习中（半吊子都算不上ww，近期在看情境主义相关\n互fo 评论留药效里最喜欢的专辑抽两个18.8，11.10开奖，微查成分互fo\n求…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119372364995772417",
+            "3_2119372364995788800",
+            "3_2119372364999954432"
+          ]
+        },
+        "author_id": "1978428582100938752",
+        "conversation_id": "2119372377314435176",
+        "created_at": "2026-11-08T10:12:05.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T11:12:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119372377314435176"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QRBhZxiUpF",
+              "end": 169,
+              "expanded_url": "https://x.com/q1anzhuo/status/2119372377314435176/photo/1",
+              "media_key": "3_2119372364995772417",
+              "start": 146,
+              "url": "https://t.co/QRBhZxiUpF"
+            },
+            {
+              "display_url": "pic.x.com/QRBhZxiUpF",
+              "end": 169,
+              "expanded_url": "https://x.com/q1anzhuo/status/2119372377314435176/photo/1",
+              "media_key": "3_2119372364995788800",
+              "start": 146,
+              "url": "https://t.co/QRBhZxiUpF"
+            },
+            {
+              "display_url": "pic.x.com/QRBhZxiUpF",
+              "end": 169,
+              "expanded_url": "https://x.com/q1anzhuo/status/2119372377314435176/photo/1",
+              "media_key": "3_2119372364999954432",
+              "start": 146,
+              "url": "https://t.co/QRBhZxiUpF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119372377314435176",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119372364995772417"
+          },
+          {
+            "media_key": "3_2119372364995788800"
+          },
+          {
+            "media_key": "3_2119372364999954432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 2200,
+          "like_count": 79,
+          "quote_count": 1,
+          "reply_count": 45,
+          "retweet_count": 27
+        },
+        "reply_settings": "everyone",
+        "text": "我终于想起来开抽奖了\n你好我是小浅！愿望是与你相连接/09美术生休学一年有余，偶尔发点丑画/友一切/💊/已戒割/文史哲学习中（半吊子都算不上ww，近期在看情境主义相关\n互fo 评论留药效里最喜欢的专辑抽两个18.8，11.10开奖，微查成分互fo\n求帮转感谢🥹\np1我推 p2💊 p3我的画 https://t.co/QRBhZxiUpF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T10:09:51.000Z",
+        "description": "泛/友一切o大了会乱骂人请无视/学习中/酒精依赖/尼古丁依赖/咖啡因依赖/https://t.co/H1C8Tea4k9\n喜欢迷幻剂//增梦剂//音乐/影视/书籍 #drugtwt\n好闺闺@AraiNogawaovo \n梨梨@Hendry540558\n好闺闺@RottenCrow1",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 90,
+                "start": 82,
+                "tag": "drugtwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 108,
+                "start": 94,
+                "username": "AraiNogawaovo"
+              },
+              {
+                "end": 125,
+                "start": 112,
+                "username": "Hendry540558"
+              },
+              {
+                "end": 141,
+                "start": 129,
+                "username": "RottenCrow1"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/ichito2",
+                "end": 60,
+                "expanded_url": "https://ngl.link/ichito2",
+                "start": 37,
+                "url": "https://t.co/H1C8Tea4k9"
+              }
+            ]
+          }
+        },
+        "id": "2041095876417122305",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119651237528572152",
+        "name": "Ichito",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041095876417122305/1779626311",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041096137311182848/ZzV_BQ6K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 809,
+          "following_count": 1320,
+          "like_count": 11806,
+          "listed_count": 0,
+          "media_count": 73,
+          "tweet_count": 665
+        },
+        "url": "",
+        "username": "Yihuiam",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-15T11:52:30.000Z",
+        "description": "这里什么都没有，只有一个精神病，一个呆傻的孩子",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/q%E2%80%861%E2…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/q%E2%80%861%E2%80%86an%E2%80%86zhuo",
+                "start": 0,
+                "url": "https://t.co/dS4XF1rvHR"
+              }
+            ]
+          }
+        },
+        "id": "1978428582100938752",
+        "is_identity_verified": false,
+        "location": "DXM星球",
+        "most_recent_tweet_id": "2119512092172779775",
+        "name": "翻越比利牛斯山8964",
+        "pinned_tweet_id": "2108061465764868395",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1978428582100938752/1785985961",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114602578537582592/D6jFRiMm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 490,
+          "following_count": 866,
+          "like_count": 12904,
+          "listed_count": 0,
+          "media_count": 163,
+          "tweet_count": 1797
+        },
+        "url": "https://t.co/dS4XF1rvHR",
+        "username": "q1anzhuo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

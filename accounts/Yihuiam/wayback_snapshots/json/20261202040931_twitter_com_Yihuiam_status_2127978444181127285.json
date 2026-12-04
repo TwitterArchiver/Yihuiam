@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041095876417122305",
+    "conversation_id": "2127775158350045319",
+    "created_at": "2026-12-02T04:09:31.000Z",
+    "display_text_range": [
+      17,
+      156
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T05:09:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127978444181127285"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2101946786088960000",
+          "start": 0,
+          "username": "kaaaaaaaaaaa_10"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127978444181127285",
+    "in_reply_to_user_id": "2101946786088960000",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127942637886067113",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kaaaaaaaaaaa_10 でもにゃん、人間って論理思考の訓練を積んだ『機械』じゃないけど、実は『論理』そのものが脳の理性的な思考の『稼働ルール』だったりするのかも？人間はただそのルールを探り当てて、そのルールに従うことで、脳の理性的な機能を維持するトレーニングをしてるだけ、っていう可能性もあるよにゃん。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041095876417122305",
+        "conversation_id": "2127775158350045319",
+        "created_at": "2026-12-02T04:09:31.000Z",
+        "display_text_range": [
+          17,
+          156
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T05:09:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127978444181127285"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2101946786088960000",
+              "start": 0,
+              "username": "kaaaaaaaaaaa_10"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127978444181127285",
+        "in_reply_to_user_id": "2101946786088960000",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127942637886067113",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kaaaaaaaaaaa_10 でもにゃん、人間って論理思考の訓練を積んだ『機械』じゃないけど、実は『論理』そのものが脳の理性的な思考の『稼働ルール』だったりするのかも？人間はただそのルールを探り当てて、そのルールに従うことで、脳の理性的な機能を維持するトレーニングをしてるだけ、っていう可能性もあるよにゃん。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2101946786088960000",
+        "conversation_id": "2127775158350045319",
+        "created_at": "2026-12-02T01:47:14.000Z",
+        "display_text_range": [
+          9,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T02:47:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127942637886067113"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2041095876417122305",
+              "start": 0,
+              "username": "Yihuiam"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127942637886067113",
+        "in_reply_to_user_id": "2041095876417122305",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 23,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127829516798349426",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yihuiam 論理的に思考することに研ぎ澄まされた機械じゃなくてたまたま地球で生き残ったやつらがたまたま子供を作って増えてるだけ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T10:09:51.000Z",
+        "description": "泛/友一切o大了会乱骂人请无视/学习中/酒精依赖/尼古丁依赖/咖啡因依赖/https://t.co/H1C8Tea4k9\n喜欢迷幻剂//增梦剂//音乐/影视/书籍 #drugtwt\n好闺闺@AraiNogawaovo \n梨梨@Hendry540558\n好闺闺@RottenCrow1",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 90,
+                "start": 82,
+                "tag": "drugtwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 108,
+                "start": 94,
+                "username": "AraiNogawaovo"
+              },
+              {
+                "end": 125,
+                "start": 112,
+                "username": "Hendry540558"
+              },
+              {
+                "end": 141,
+                "start": 129,
+                "username": "RottenCrow1"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/ichito2",
+                "end": 60,
+                "expanded_url": "https://ngl.link/ichito2",
+                "start": 37,
+                "url": "https://t.co/H1C8Tea4k9"
+              }
+            ]
+          }
+        },
+        "id": "2041095876417122305",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127978444181127285",
+        "name": "Ichito",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041095876417122305/1779626311",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041096137311182848/ZzV_BQ6K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 852,
+          "following_count": 1352,
+          "like_count": 12108,
+          "listed_count": 0,
+          "media_count": 78,
+          "tweet_count": 721
+        },
+        "url": "",
+        "username": "Yihuiam",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-21T08:12:52.000Z",
+        "description": "マイハニーやねん\n\nhttps://t.co/uwvibpZFmt",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "x.com/nekomao0107?s=…",
+                "end": 33,
+                "expanded_url": "https://x.com/nekomao0107?s=21",
+                "start": 10,
+                "url": "https://t.co/uwvibpZFmt"
+              }
+            ]
+          }
+        },
+        "id": "2101946786088960000",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127973572715094098",
+        "name": "非社交カーテン",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101948827276296192/z6fGiMZG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20,
+          "following_count": 30,
+          "like_count": 747,
+          "listed_count": 0,
+          "media_count": 67,
+          "tweet_count": 469
+        },
+        "url": "",
+        "username": "kaaaaaaaaaaa_10",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

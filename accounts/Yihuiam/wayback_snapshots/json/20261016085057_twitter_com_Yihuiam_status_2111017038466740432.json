@@ -1,0 +1,394 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2041095876417122305",
+    "conversation_id": "2111002362831909171",
+    "created_at": "2026-10-16T08:50:57.000Z",
+    "display_text_range": [
+      40,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T09:50:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111017038466740432"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2074936970610987008",
+          "start": 0,
+          "username": "NicoleTravabgk"
+        },
+        {
+          "end": 27,
+          "id": "2085173242814451712",
+          "start": 16,
+          "username": "yuda4_8964"
+        },
+        {
+          "end": 39,
+          "id": "1630054577511997440",
+          "start": 28,
+          "username": "ch95032580"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111017038466740432",
+    "in_reply_to_user_id": "2074936970610987008",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111002362831909171",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NicoleTravabgk @yuda4_8964 @ch95032580 听歌听歌"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041095876417122305",
+        "conversation_id": "2111002362831909171",
+        "created_at": "2026-10-16T08:50:57.000Z",
+        "display_text_range": [
+          40,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T09:50:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111017038466740432"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2074936970610987008",
+              "start": 0,
+              "username": "NicoleTravabgk"
+            },
+            {
+              "end": 27,
+              "id": "2085173242814451712",
+              "start": 16,
+              "username": "yuda4_8964"
+            },
+            {
+              "end": 39,
+              "id": "1630054577511997440",
+              "start": 28,
+              "username": "ch95032580"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111017038466740432",
+        "in_reply_to_user_id": "2074936970610987008",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111002362831909171",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NicoleTravabgk @yuda4_8964 @ch95032580 听歌听歌"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2074936970610987008",
+        "conversation_id": "2111002362831909171",
+        "created_at": "2026-10-16T07:52:38.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T08:52:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111002362831909171"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 32,
+              "id": "1630054577511997440",
+              "start": 21,
+              "username": "ch95032580"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111002362831909171",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 105,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "备用号又被封😭昨天忘记开奖了，上期中奖者\n@ch95032580\n 这次也是老样子空投一份「小黄烟」，关注转发，评论一下你的爱好，就有机会获得哦🍃"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T10:09:51.000Z",
+        "description": "泛/友一切o大了会乱骂人请无视/学习中/酒精依赖/尼古丁依赖/咖啡因依赖/https://t.co/H1C8Tea4k9\n喜欢迷幻剂//增梦剂//音乐/影视/书籍 #drugtwt\n好闺闺@AraiNogawaovo \n梨梨@Hendry540558\n好闺闺@RottenCrow1",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 90,
+                "start": 82,
+                "tag": "drugtwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 108,
+                "start": 94,
+                "username": "AraiNogawaovo"
+              },
+              {
+                "end": 125,
+                "start": 112,
+                "username": "Hendry540558"
+              },
+              {
+                "end": 141,
+                "start": 129,
+                "username": "RottenCrow1"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/ichito2",
+                "end": 60,
+                "expanded_url": "https://ngl.link/ichito2",
+                "start": 37,
+                "url": "https://t.co/H1C8Tea4k9"
+              }
+            ]
+          }
+        },
+        "id": "2041095876417122305",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111017038466740432",
+        "name": "Ichito",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041095876417122305/1779626311",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041096137311182848/ZzV_BQ6K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 731,
+          "following_count": 1184,
+          "like_count": 10578,
+          "listed_count": 0,
+          "media_count": 72,
+          "tweet_count": 588
+        },
+        "url": "",
+        "username": "Yihuiam",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-08T19:23:10.000Z",
+        "description": "杀不死我的，只会让我更加强大\n平等交流社区/实验科研/药物科普/rc出售\n逃生仓：@FffffNnnnnYyyyy\ntg群：https://t.co/6dIV2Getm3\n频道：https://t.co/iotvF7pLoK",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 41,
+                "username": "FffffNnnnnYyyyy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/+gjb2OqUsan1jO…",
+                "end": 85,
+                "expanded_url": "https://t.me/+gjb2OqUsan1jOGNl",
+                "start": 62,
+                "url": "https://t.co/6dIV2Getm3"
+              },
+              {
+                "display_url": "t.me/pingjingluo",
+                "end": 112,
+                "expanded_url": "https://t.me/pingjingluo",
+                "start": 89,
+                "url": "https://t.co/iotvF7pLoK"
+              }
+            ]
+          }
+        },
+        "id": "2074936970610987008",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111002362831909171",
+        "name": "平静屋（rc有售）",
+        "pinned_tweet_id": "2108233058336039176",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101285311938797568/8lGOnqme_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 376,
+          "following_count": 45,
+          "like_count": 159,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 68
+        },
+        "url": "",
+        "username": "NicoleTravabgk",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-06T01:20:17.000Z",
+        "description": "玉大 he/him 💊 都会回除了无内容 @yuda3_8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 21,
+                "username": "yuda3_8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuda21436",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuda21436",
+                "start": 0,
+                "url": "https://t.co/QEGYX96Exs"
+              }
+            ]
+          }
+        },
+        "id": "2085173242814451712",
+        "is_identity_verified": false,
+        "location": "你家",
+        "most_recent_tweet_id": "2111012683655135398",
+        "name": "𝖞𝖚𝖉𝖆🏴‍☠️(4.0)",
+        "pinned_tweet_id": "2110365939908939885",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085173242814451712/1790836439",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085174857097150464/Dke2R4rR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 292,
+          "following_count": 285,
+          "like_count": 19201,
+          "listed_count": 0,
+          "media_count": 70,
+          "tweet_count": 857
+        },
+        "url": "https://t.co/QEGYX96Exs",
+        "username": "yuda4_8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-27T03:58:04.000Z",
+        "description": "oder/穿孔/不割  这里是烈日，会偶尔出售自己用不完的💊，少量贴身原味回点血喵，互fo欢迎，没看到请私信我\n我的ngl：https://t.co/n7FFP9hOfi\n防走丢tg：@thesun324909",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 105,
+                "start": 92,
+                "username": "thesun324909"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/lion200403",
+                "end": 85,
+                "expanded_url": "https://ngl.link/lion200403",
+                "start": 62,
+                "url": "https://t.co/n7FFP9hOfi"
+              }
+            ]
+          }
+        },
+        "id": "1630054577511997440",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2111013676862074977",
+        "name": "烈日",
+        "pinned_tweet_id": "2107694342819439072",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1630054577511997440/1790992742",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108170733075722240/SP_OVxor_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 174,
+          "following_count": 216,
+          "like_count": 50,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 193
+        },
+        "url": "",
+        "username": "ch95032580",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
